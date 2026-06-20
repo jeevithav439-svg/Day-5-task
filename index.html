@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeevitha V Portfolio</title>
+
+<style>
+*{
+        margin:0;
+            padding:0;
+                box-sizing:border-box;
+                    font-family:Arial,sans-serif;
+}
+
+html{
+        scroll-behavior:smooth;
+}
+
+body{
+        background:#f4f4f4;
+            color:#333;
+}
+
+nav{
+        background:#222;
+            position:fixed;
+                top:0;
+                    width:100%;
+                        padding:15px;
+                            text-align:center;
+                                z-index:1000;
+}
+
+nav a{
+        color:white;
+            text-decoration:none;
+                margin:15px;
+                    font-weight:bold;
+}
+
+nav a:hover{
+        color:yellow;
+}
+
+section{
+        padding:100px 20px;
+}
+
+.container{
+        width:90%;
+            max-width:900px;
+                margin:auto;
+}
+
+.card{
+        background:white;
+            padding:20px;
+                margin-top:20px;
+                    border-radius:10px;
+                        box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.profile{
+        text-align:center;
+            margin-top:50px;
+}
+
+.profile img{
+        width:220px;
+            height:220px;
+                border-radius:50%;
+                    object-fit:cover;
+                        border:5px solid #333;
+}
+
+.profile h1{
+        margin-top:15px;
+}
+
+.profile h3{
+        color:gray;
+}
+
+.skill{
+        display:inline-block;
+            background:#007bff;
+                color:white;
+                    padding:10px 15px;
+                        margin:5px;
+                            border-radius:20px;
+}
+
+ul{
+        margin-left:20px;
+            margin-top:10px;
+}
+
+li{
+        margin-bottom:10px;
+}
+
+input,textarea{
+        width:100%;
+            padding:10px;
+                margin-top:10px;
+                    border:1px solid #ccc;
+                        border-radius:5px;
+}
+
+button{
+        background:green;
+            color:white;
+                border:none;
+                    padding:10px 20px;
+                        margin-top:10px;
+                            border-radius:5px;
+                                cursor:pointer;
+}
+
+button:hover{
+        background:#0b7a0b;
+}
+
+.card a{
+        color:blue;
+            text-decoration:underline;
+}
+
+footer{
+        background:#222;
+            color:white;
+                text-align:center;
+                    padding:15px;
+}
+
+#msg{
+        color:green;
+            margin-top:10px;
+                font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#achievements">Achievements</a>
+<a href="#hobbies">Hobbies</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<div class="container">
+<div class="profile">
+
+<img src="jeevitha.jpg" alt="Jeevitha V">
+
+<h1>Jeevitha V</h1>
+<h3>Student</h3>
+
+<p>Anna University Regional Campus, Tirunelveli</p>
+
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<div class="card">
+
+<h2>About Me</h2>
+
+<p>
+I am Jeevitha V, a student pursuing B.E. Electronics and Communication Engineering at Anna University Regional Campus, Tirunelveli. I am interested in Frontend Development and Web Technologies. I continuously improve my technical skills through online courses, technical events, and project development.
+</p>
+
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+<div class="card">
+
+<h2>Educational Details</h2>
+
+<ul>
+<li>B.E. Electronics and Communication Engineering (ECE)</li>
+<li>Anna University Regional Campus, Tirunelveli</li>
+<li>Currently Pursuing</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<div class="card">
+
+<h2>Skills</h2>
+
+<span class="skill">HTML</span>
+<span class="skill">Java</span>
+<span class="skill">Frontend Development</span>
+
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<div class="card">
+
+<h2>Projects</h2>
+
+<ul>
+<li>RiverSense-AI – Intelligent Flood Monitoring and Pollution Detection System</li>
+<li>Personal Portfolio Website</li>
+<li>Web Development Projects</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="achievements">
+<div class="container">
+<div class="card">
+
+<h2>Achievements</h2>
+
+<ul>
+<li>NPTEL Certification (Expected Next Month)</li>
+<li>Participated in Technical Events</li>
+<li>Completed Online Courses</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="hobbies">
+<div class="container">
+<div class="card">
+
+<h2>Hobbies</h2>
+
+<ul>
+<li>Listening to Music</li>
+<li>Reading Books</li>
+<li>Web Designing</li>
+<li>Learning New Technologies</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="card">
+
+<h2>Contact Me</h2>
+
+<p><b>Email:</b> jeevitha2007@gmail.com</p>
+
+<p><b>Phone:</b> +91 9600629534</p>
+
+<p>
+<b>LinkedIn:</b>
+<a href="https://www.linkedin.com/in/jeevitha-v-b9b918375" target="_blank">
+www.linkedin.com/in/jeevitha-v-b9b918375
+</a>
+</p>
+
+<form onsubmit="showMessage(); return false;">
+
+<input type="text" placeholder="Enter Your Name" required>
+
+<input type="email" placeholder="Enter Your Email" required>
+
+<textarea rows="5" placeholder="Enter Your Message" required></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<p id="msg"></p>
+
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Jeevitha V | Portfolio Website
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").innerHTML =
+    "Thank You! Your message has been submitted successfully.";
+}
+</script>
+
+</body>
+</html>
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
+}
